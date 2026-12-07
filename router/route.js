@@ -1,5 +1,5 @@
 import { Router } from "express";
-cons router = Router();
+const router = Router();
 
 /** import controllers */
 import * as controller from '../controllers/controller.js';
