@@ -1,5 +1,5 @@
 import { Router } from "express";
- router = Router();
+co router = Router();
 
 /** import controllers */
 import * as controller from '../controllers/controller.js';
