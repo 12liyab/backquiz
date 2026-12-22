@@ -1,4 +1,4 @@
- mongoose from "mongoose";
+im mongoose from "mongoose";
 const { Schema } = mongoose;
 
 /** question model */
