@@ -1,4 +1,4 @@
-import mongoose from "mongoose";
+ mongoose from "mongoose";
 const { Schema } = mongoose;
 
 /** question model */
