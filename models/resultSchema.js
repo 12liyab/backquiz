@@ -1,4 +1,4 @@
-import mong from "mongoose";
+import mongoo from "mongoose";
 const { Schema } = mongoose;
 
 
